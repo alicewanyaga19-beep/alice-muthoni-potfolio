@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alice Muthoni Wanyaga | Professional Portfolio</title>
+<style>
+:root {
+  --navy: #142b45;
+  --teal: #239b91;
+  --light: #f3f7f8;
+  --text: #344256;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: white;
+}
+nav {
+  background: var(--navy);
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+nav strong { font-size: 19px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 17px;
+  font-size: 14px;
+}
+nav a:hover { color: #65d2c3; }
+.hero {
+  background: linear-gradient(120deg, #142b45, #246b76);
+  color: white;
+  padding: 100px 9%;
+  display: flex;
+  align-items: center;
+  min-height: 440px;
+}
+.hero-content { max-width: 750px; }
+.hero .tag {
+  color: #8ce0d5;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  font-weight: bold;
+}
+h1 {
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+.hero p { font-size: 18px; color: #e1edf0; }
+.btn {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  margin-top: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn:hover { background: #167d76; }
+section { padding: 75px 9%; }
+section:nth-child(even) { background: var(--light); }
+.section-title {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+.underline {
+  width: 55px;
+  height: 4px;
+  background: var(--teal);
+  margin-bottom: 30px;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 35px;
+}
+.profile-box, .card {
+  background: white;
+  padding: 25px;
+  border-radius: 9px;
+  box-shadow: 0 4px 18px rgba(20,43,69,.07);
+}
+.profile-box h3, .card h3 { color: var(--navy); margin-bottom: 12px; }
+.profile-box p { margin-bottom: 12px; }
+.info p { padding: 7px 0; border-bottom: 1px solid #eee; }
+.skills-grid, .cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.skill {
+  background: white;
+  padding: 22px;
+  border-radius: 8px;
+  border-left: 4px solid var(--teal);
+  box-shadow: 0 3px 12px rgba(0,0,0,.04);
+}
+.skill h3 { color: var(--navy); font-size: 17px; margin-bottom: 8px; }
+.experience {
+  border-left: 3px solid var(--teal);
+  padding: 5px 0 15px 25px;
+  max-width: 850px;
+}
+.experience h3 { color: var(--navy); }
+.date { color: var(--teal); font-weight: bold; }
+ul { padding-left: 22px; margin-top: 10px; }
+li { margin-bottom: 7px; }
+.education-card {
+  background: white;
+  padding: 22px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border-left: 4px solid var(--teal);
+}
+.education-card h3 { color: var(--navy); }
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+.contact h2 { color: white; }
+.contact p { margin: 12px 0; }
+.contact a { color: #8ce0d5; text-decoration: none; }
+footer {
+  background: #0d2035;
+  color: #d6e1e8;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+@media(max-width:700px) {
+  nav { justify-content: center; }
+  nav a { margin: 5px 8px; }
+  .hero { padding: 70px 7%; }
+  section { padding: 55px 7%; }
+  .about-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>ALICE WANYAGA</strong>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">Welcome to my professional portfolio</span>
+    <h1>Alice Muthoni Wanyaga</h1>
+    <p>Health Records & Administrative Officer | Data Entry Specialist</p>
+    <p style="margin-top:15px">
+      Organizing information. Supporting healthcare.
+      Delivering accurate administrative solutions.
+    </p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+    <a href="#contact" class="btn" style="background:transparent;border:1px solid white;margin-left:8px">Contact Me</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="underline"></div>
+  <div class="about-grid">
+    <div class="profile-box">
+      <h3>Professional Introduction</h3>
+      <p>
+        I am an organized and detail-oriented Health Records and
+        Information Technology professional with a Diploma in
+        Health Records and Information Technology from Kenya
+        Medical Training College.
+      </p>
+      <p>
+        I have practical experience supporting healthcare records
+        management, patient administration, data entry, reporting
+        and administrative operations.
+      </p>
+      <p>
+        I am proficient in Microsoft Office and Google Workspace,
+        digital record keeping, spreadsheet management and
+        document preparation.
+      </p>
+      <p>
+        I am interested in remote opportunities in administrative
+        support, virtual assistance, data entry and healthcare
+        administration. I value accuracy, confidentiality,
+        teamwork and timely delivery.
+      </p>
+    </div>
+    <div class="profile-box info">
+      <h3>Professional Details</h3>
+      <p><strong>Location:</strong> Kenya</p>
+      <p><strong>Qualification:</strong> Diploma</p>
+      <p><strong>Specialization:</strong> Health Records & IT</p>
+      <p><strong>Work Interest:</strong> Remote Opportunities</p>
+      <p><strong>Availability:</strong> Open to Opportunities</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills & Expertise</h2>
+  <div class="underline"></div>
+  <div class="skills-grid">
+    <div class="skill">
+      <h3>Data Entry & Management</h3>
+      <p>Digital data entry, data organization, data wrangling,
+      analysis and spreadsheet management.</p>
+    </div>
+    <div class="skill">
+      <h3>Healthcare Records</h3>
+      <p>Electronic Medical Records (EMR), patient registration,
+      medical documentation and records auditing.</p>
+    </div>
+    <div class="skill">
+      <h3>Microsoft Office</h3>
+      <p>Microsoft Word, Excel, Outlook and document preparation.</p>
+    </div>
+    <div class="skill">
+      <h3>Google Workspace</h3>
+      <p>Google Docs, digital collaboration and document management.</p>
+    </div>
+    <div class="skill">
+      <h3>Data Analysis & Reporting</h3>
+      <p>Health data visualization, dashboards, charts and
+      analytical reporting.</p>
+    </div>
+    <div class="skill">
+      <h3>Administrative Support</h3>
+      <p>Scheduling, communication, coordination, billing and
+      general office administration.</p>
+    </div>
+    <div class="skill">
+      <h3>Data Governance</h3>
+      <p>Confidentiality, information security, data protection
+      and responsible records management.</p>
+    </div>
+    <div class="skill">
+      <h3>Performance Monitoring</h3>
+      <p>Indicator tracking, service delivery monitoring and
+      trend analysis.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+  <div class="underline"></div>
+  <div class="experience">
+    <span class="date">2025 – 2026</span>
+    <h3>Health Records & Administrative Officer</h3>
+    <p><strong>Caitlin O'Hara Community Health Clinic</strong></p>
+    <p>Responsible for supporting medical records, administrative,
+    financial and operational activities.</p>
+    <br>
+    <h3>Key Responsibilities</h3>
+    <ul>
+      <li>Registered patients, managed appointments and coordinated
+      clinic activities.</li>
+      <li>Maintained secure and accurate patient records.</li>
+      <li>Audited medical documentation and ensured confidentiality.</li>
+      <li>Coordinated patient follow-ups.</li>
+      <li>Managed patient billing, payments and financial records.</li>
+      <li>Monitored clinic supplies, procurement and inventory.</li>
+      <li>Collected, organized, analyzed and reported clinic data.</li>
+      <li>Prepared monthly Ministry of Health reports.</li>
+      <li>Supported research, monitoring and evaluation activities.</li>
+      <li>Maintained staff records and monitored professional
+      licenses and certificates.</li>
+      <li>Identified opportunities to improve clinic operations.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education & Qualifications</h2>
+  <div class="underline"></div>
+
+  <div class="education-card">
+    <h3>Diploma in Health Records and Information Technology</h3>
+    <p>Kenya Medical Training College (KMTC), Murang'a</p>
+    <span class="date">2024</span>
+  </div>
+
+  <div class="education-card">
+    <h3>Certificate in Computer Applications</h3>
+    <p>Nanyuki Institute of Communication and Advanced Technology</p>
+  </div>
+
+  <div class="education-card">
+    <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+    <p>St Jude Girls</p>
+    <span class="date">2018</span>
+  </div>
+</section>
+
+<section id="strengths">
+  <h2 class="section-title">Personal Attributes</h2>
+  <div class="underline"></div>
+  <div class="cards-grid">
+    <div class="card"><h3>Attention to Detail</h3>
+      <p>Committed to accuracy and consistency when handling
+      information and records.</p></div>
+    <div class="card"><h3>Time Management</h3>
+      <p>Able to prioritize tasks, manage multiple responsibilities
+      and meet deadlines.</p></div>
+    <div class="card"><h3>Communication</h3>
+      <p>Strong written and verbal communication and
+      professional interpersonal skills.</p></div>
+    <div class="card"><h3>Problem Solving</h3>
+      <p>Analytical and critical-thinking skills focused on
+      efficiency and continuous improvement.</p></div>
+    <div class="card"><h3>Adaptability</h3>
+      <p>Willingness to learn, embrace new technologies and
+      develop professionally.</p></div>
+    <div class="card"><h3>Integrity & Confidentiality</h3>
+      <p>Committed to patient confidentiality, ethical conduct
+      and responsible data protection.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <div class="underline" style="margin:15px auto 25px"></div>
+  <p>I am open to opportunities in remote administration,
+  data entry, virtual assistance and healthcare records management.</p>
+  <p><strong>Phone:</strong> <a href="tel:0708565188">0708565188</a></p>
+  <p><strong>Email:</strong>
+    <a href="mailto:alicewanyaga19@gmail.com">alicewanyaga19@gmail.com</a>
+  </p>
+  <p><strong>LinkedIn:</strong>
+    <a href="https://www.linkedin.com/in/alice-reynold-144462453"
+       target="_blank" rel="noopener noreferrer">View My LinkedIn Profile</a>
+  </p>
+  <a href="mailto:alicewanyaga19@gmail.com" class="btn">Send Me an Email</a>
+</section>
+
+<footer>
+  <p>© 2026 Alice Muthoni Wanyaga. All Rights Reserved.</p>
+  <p>Health Records | Administration | Data Management</p>
+</footer>
+
+</body>
+</html>
